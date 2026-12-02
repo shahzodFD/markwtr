@@ -1,0 +1,44 @@
+.input {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+
+}
+
+
+.input .sel {
+ border-radius: 2px;
+width: 95%;
+height: 40px;
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 14px;
+line-height: 143%;
+letter-spacing: 0.15em;
+text-transform: uppercase;
+color: #c09188;
+border: none;
+
+}
+.input h1 {
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 14px;
+line-height: 143%;
+letter-spacing: 0.15em;
+text-transform: uppercase;
+color: #1d1d1d;
+margin-bottom: 8px;
+margin-top: 30px;
+}
+.d1 {
+    width: 314px;
+height: 40px;
+margin-bottom: 50px;
+}
+.d2 {
+    width: 314px;
+height: 40px;
+margin-bottom: 50px;
+}

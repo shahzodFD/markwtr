@@ -1,0 +1,116 @@
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #1d1d1d;
+
+height: 257px;
+background: #e8ccba;
+}
+
+.footer__wrapper {
+    width: 342px;
+    height: 257px;
+    border-right: 1px solid #1d1d1d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 25px;
+    
+}
+.footer__wrapper span {
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 14px;
+letter-spacing: 0.15em;
+text-transform: uppercase;
+text-align: center;
+color: #1d1d1d;
+}
+
+.footer__content img {
+    display: block;
+    margin: 49px auto 52px;
+
+}
+
+.content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+     border-top: 1px solid #000;
+    height: 47px;
+   
+}
+
+.content h6 {
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 12px;
+line-height: 150%;
+letter-spacing: 0.15em;
+text-transform: uppercase;
+text-align: center;
+color: #1d1d1d; 
+margin-top: 16px;
+}
+
+
+.footer__end {
+    width: 340px;
+    height: 257px;
+    border-right: 1px solid black;
+    border-left: 1px solid black;
+    background-color:  #e8ccba;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+
+}
+
+.footer__end h5 {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    text-align: center;
+    color: #1d1d1d;
+}
+
+
+@media(max-width:675px ) {
+    .content {
+        gap: 20px;
+    }
+    .content h6 {
+        font-size: 10px;
+        font-weight: 550px;
+    }
+
+    .footer__wrapper {
+        gap: 15px;
+    }
+    .footer__wrapper span {
+        font-weight: 600;
+        font-size: 12px;
+    }
+    .footer__end h5 {
+        font-weight: 600;
+        font-size: 12px;
+    }
+}
+
+@media(max-width:540px) {
+    .content {
+        gap: 10px;
+    }
+    .content h6 {
+        font-size: 9px;
+        font-weight: 500px;
+    }
+}

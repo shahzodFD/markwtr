@@ -1,0 +1,275 @@
+.header {
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 30px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    
+}
+.main__header {
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 30px;
+    position: relative;
+    top: 0;
+    left: 0;
+    right: 0;
+    
+}
+.header__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.main__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header a {
+
+font-weight: 700;
+font-size: 14px;
+line-height: 129%;
+letter-spacing: 0.15em;
+text-transform: uppercase;
+text-align: center;
+color: #fff;
+}
+.main__header a {
+
+font-weight: 700;
+font-size: 14px;
+line-height: 129%;
+letter-spacing: 0.15em;
+text-transform: uppercase;
+text-align: center;
+color: #000000;
+}
+
+.header li {
+ 
+font-weight: 700;
+font-size: 14px;
+line-height: 129%;
+letter-spacing: 0.15em;
+text-transform: uppercase;
+text-align: center;
+color: #ffffff;
+}
+.main__header li {
+ 
+font-weight: 700;
+font-size: 14px;
+line-height: 129%;
+letter-spacing: 0.15em;
+text-transform: uppercase;
+text-align: center;
+color: #090808;
+}
+
+.header__list {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.main__header ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.header h4 {
+
+font-weight: 700;
+font-size: 14px;
+line-height: 129%;
+letter-spacing: 0.15em;
+text-transform: uppercase;
+text-align: center;
+color: #fff;
+text-transform:capitalize;
+}
+.main__header h4 {
+
+font-weight: 700;
+font-size: 14px;
+line-height: 129%;
+letter-spacing: 0.15em;
+text-transform: uppercase;
+text-align: center;
+color: #000000;
+text-transform:capitalize;
+}
+
+.burger {
+    width: 50px;
+    display: none;
+    cursor: pointer;
+}
+.burger img {
+    width: 100%;
+    pointer-events: none;
+}
+
+.modal {
+    position: fixed;
+  
+    inset: 0 ;
+  
+ 
+    background-color: rgba(0, 0, 0, 0.581);
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.2);
+    transition: right 0.3s ease-in-out; 
+    z-index: 90;
+    display: none;
+    padding-top: 20px;
+    transform: translateX(-2000px);
+    transition: 500ms;
+
+}
+
+
+.modal.show {
+    transform: scale(1);
+    transition: 500ms;
+}
+
+
+.modal__content ul {
+    list-style: none;
+display: grid;
+grid-template-columns: repeat(1,1fr);
+    margin-top: 200px;
+   
+  
+    text-align: center;
+    
+   
+}
+
+.modal__content ul li {
+    font-size: 24px;
+ 
+    color: black;
+    cursor: pointer;
+    
+    text-align: center;
+    transition: 300ms;
+    text-shadow: 0px 10px 25px rgb(76, 73, 73); 
+}
+.modal__content ul li img {
+    margin-right: 10px;
+}
+.modal__content ul li:hover {
+    transform: scale(1.1);
+    transition: 300ms;
+}
+
+.modal__content ul a {
+    
+    font-size: 24px;
+    margin: 15px 0;
+    color: black;
+  
+   
+}
+
+.modal__content{
+    position: fixed;
+inset: 0;
+
+    z-index: 99;
+    transform: translateX(2000px);
+    transition: 300ms;
+    background-color: rgb(152, 66, 66);
+    
+    border-radius: 10px;
+}
+.open{
+    transform: translateX(0px);
+    transition: 300ms;
+}
+.close {
+    position: absolute;
+    top: 0px;
+    right: 10px;
+    width: 40px;
+    cursor: pointer;
+  
+    
+}
+
+.close img {
+    width: 100%;
+}
+
+
+
+
+
+
+
+
+@media(max-width:750px) {
+ .header ul {
+    gap: 10px;
+ }
+}
+@media(max-width:750px) {
+ .main__header ul {
+    gap: 10px;
+ }
+}
+
+@media(min-width:650px) {
+    .modal {
+       
+        position: absolute;
+        right: -2000px;
+        top: -2000px;
+    }
+    .modal__content {
+        display: none;
+    }
+
+}
+
+@media(max-width:650px) {
+    .header__list {
+        display: none;
+    }
+    .header__user{
+        display: none;
+    }
+    .burger{
+        display: block;
+    }
+    .header img {
+        margin-top: 20px;
+    }
+}
+@media(max-width:650px) {
+    .main__header .header__list {
+        display: none;
+    }
+    .main__header .header__user{
+        display: none;
+    }
+    .main__header.burger{
+        display: block;
+    }
+    .main__header .header img {
+        margin-top: 20px;
+    }
+}
+
+
+
+
+
+

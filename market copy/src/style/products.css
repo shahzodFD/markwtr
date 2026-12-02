@@ -1,0 +1,99 @@
+.product__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+
+.product .form {
+    margin-top: 100px;
+}
+
+.product .product__wrapper {
+    margin-top: 100px;
+}
+
+.product .q {
+    margin-top: 100px;
+}
+
+.product .form button {
+    margin-top: 10px;
+
+}
+
+
+
+.product__wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.product__wrapper .cardd {
+    width: 150px;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid rgb(167, 128, 95);
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.15);
+    background-color: white;
+    transition: 300ms;
+}
+.cardd:hover {
+    transform: scale(1.1);
+    transition: 300ms;
+}
+
+
+.form h2 {
+    color: #a08f86;
+    margin-left: 5px;
+    margin-bottom: 10px;
+}
+
+
+.cardd img {
+ 
+ display: block;
+ margin: 10px auto;
+
+}
+
+.cardd h4 {
+    color: #a08f86;
+     margin-bottom: 5px;
+  text-align: center;
+}
+
+.cardd button {
+    padding: 2px;
+    border: none;
+    border-radius: 6px;
+    background: rgba(202, 96, 8, 0.8);
+    color: white;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    backdrop-filter: blur(5px);
+   margin-bottom: 10px;
+   margin-left: 7px;
+   padding: 3px;
+   width: 130px;
+}
+
+.cardd button:hover {
+    background: rgba(168, 139, 117, 0.9);
+    box-shadow: 0px 5px 15px rgba(184, 154, 130, 0.5);
+}
+
+.updateform {
+    display: none;
+}
+
+.oopeen {
+    display: block;
+}
+
